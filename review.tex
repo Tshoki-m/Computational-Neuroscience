@@ -1,0 +1,129 @@
+% 
+% Annual CCN conference
+% Sample LaTeX Two-Page Summary -- Proceedings Format
+% based on the prior cognitive science style file
+
+% Original : Ashwin Ram (ashwin@cc.gatech.edu)       04/01/1994
+% Modified : Johanna Moore (jmoore@cs.pitt.edu)      03/17/1995
+% Modified : David Noelle (noelle@ucsd.edu)          03/15/1996
+% Modified : Pat Langley (langley@cs.stanford.edu)   01/26/1997
+% Latex2e corrections by Ramin Charles Nakisa        01/28/1997 
+% Modified : Tina Eliassi-Rad (eliassi@cs.wisc.edu)  01/31/1998
+% Modified : Trisha Yannuzzi (trisha@ircs.upenn.edu) 12/28/1999 (in process)
+% Modified : Mary Ellen Foster (M.E.Foster@ed.ac.uk) 12/11/2000
+% Modified : Ken Forbus                              01/23/2004
+% Modified : Eli M. Silk (esilk@pitt.edu)            05/24/2005
+% Modified : Niels Taatgen (taatgen@cmu.edu)        10/24/2006
+% Modified : David Noelle (dnoelle@ucmerced.edu)     11/19/2014
+% Modified : Konrad Kording (koerding@gmail.com)     2/15/2017
+% Modified : Thomas Naselaris (tnaselar@gmail.com)   3/18/2022
+
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage{ccn}
+\usepackage{pslatex}
+\usepackage{apacite}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{natbib}
+\usepackage{float}
+
+\usepackage{hyperref}       % hyperlinks
+\usepackage{url}            % simple URL typesetting
+\usepackage{booktabs}       % professional-quality tables
+\usepackage{amsfonts}       % blackboard math symbols
+\usepackage{nicefrac}       % compact symbols for 1/2, etc.
+\usepackage{microtype}      % microtypography
+\usepackage{xcolor}         % colors
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{mathtools}
+\usepackage{amsthm}
+\usepackage{graphicx}
+\usepackage{svg}
+\usepackage[labelfont=bf, margin=0.8cm, font=sf]{caption}
+% \usepackage[margin=0.5in]{geometry}
+
+\title{Review of Sutton et al.\ (2024): A Spiking Continuous Attractor Model of Grid Cells with Hippocampome.org Parameters}
+ 
+\author{{\large \bf Group Member 1 } \\ University of the Witwatersrand, 1 Jan Smuts Ave,\\ Braamfontein, Johannesburg, 2000, South Africa
+  \AND {\large \bf Group Member 2 } \\ University of the Witwatersrand, 1 Jan Smuts Ave,\\ Braamfontein, Johannesburg, 2000, South Africa}
+
+
+\begin{document}
+
+\maketitle
+% NOTE: the template's two blank \newpage lines were kept as-is; check the compiled PDF and ask your lecturer if unsure.
+% \section{Abstract}
+% {
+% \bf
+% \looseness=-1
+% Roughly 20 lines. It should follow the format of the paper where each section is summarised as a sentence (not a fixed rule but a bit of a heuristic).
+% }
+% \begin{quote}
+% \small
+% \textbf{Keywords:} 
+% 3 Words or phrases that give the main categories or topics of the work
+% \end{quote}
+
+\section{Summary} \label{Summary}
+\looseness=-1
+% ONE paragraph, in YOUR words (not the abstract). Cover: (1) question -- can a continuous attractor network (CAN)
+% of grid cells still work when built from measured neuron/synapse properties? (2) method -- Izhikevich neurons +
+% Tsodyks--Markram synapses from Hippocampome.org, centre-surround inhibition via three interneuron types,
+% conjunctive velocity cells, CA1 place-cell drift correction, driven by recorded mouse trajectories; (3) results --
+% spacing/size/rate match 29 real cells, three grid scales, parameter sweeps; (4) contribution -- open code/data.
+% Say honestly what you were unsure about.
+TODO
+
+\section{Originality}
+\subsubsection{Strengths}
+% Context: Burak--Fiete (2009) rate-based CAN; Solanka et al.\ (2015) spiking CAN with place cells. What is new here?
+% Level of abstraction: compare with those models (more/less general?). Do you agree with their choice?
+TODO
+\subsubsection{Weaknesses}
+% Candidate points to VERIFY yourself before using: how much is new vs.\ Solanka et al.; interneuron parameters are
+% generic fast-spiking, not data-driven; connectivity numbers in Table 2 vs.\ the 25.9\% quoted; grid scale set by hand.
+TODO
+
+\section{Clarity}
+% Figures/captions/tables: which are self-contained, which are not (e.g.\ Fig.~3 panels, Fig.~2 axes, Table 2 footnotes,
+% reliance on Supplementary Materials for the CS weights and methods). Be concrete.
+TODO
+
+\section{Quality}
+% Design vs.\ question; abstraction level vs.\ question; Wilcoxon p-values as evidence of match; selection of 6
+% simulations; sensitivity analysis design (9 values, interpolation, 2D slices); grid-score threshold 0.2; role of place
+% input; excluded speeds. Fair interpretation? Always say whether you agree with the abstraction.
+TODO
+
+\section{Significance}
+% Theory--experiment loop: what in the paper is testable (IM-parameter fits of grid vs.\ non-grid cells, raster/toroidal
+% structure, Alzheimer's perturbations)? How would results feed back into the model? Strengths AND weaknesses.
+TODO
+
+\section{Reproducibility}
+% NOT in the template but required by the brief (15\%). Describe what you implemented (scaled-down NumPy, Tables 1--2),
+% what was underspecified (CS weight profile, conductance units), what you had to tune, and the result
+% (static bumps form; time-shift null gave chance-level grid scores: see summary.json). Be honest about success/failure.
+% Include the NeurIPS Checklist (reproduction code) and the Wits Science Faculty AI Declaration with the submission.
+TODO
+
+\section{Acknowledgements (Not in Page Limit -- you will probably not have one)}
+None.
+
+\section{Contribution Statements (Not in Page Limit)}
+TODO
+
+\bibliographystyle{apacite}
+
+\setlength{\bibleftmargin}{.125in}
+\setlength{\bibindent}{-\bibleftmargin}
+
+\bibliography{ccn_style}
+\newpage
+\section{Appendix}
+% Figures/tables from the paper or from your reproduction (e.g.\ top\_rate\_maps.png, grid\_score\_hist.png).
+% Captions must explain the point of each figure. No new review comments here.
+
+\end{document}
